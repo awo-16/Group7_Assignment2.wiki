@@ -13,4 +13,7 @@ Welcome to the Group7_Assignment2 Page 2 wiki!
 ### Nothing to change, the tasks are good practice for the objectives.
 
 # **Augusta**
- 
+ ![Screenshot 4]()
+### The most challenging part of the project was keeping track of the various steps and locations of items both locally and remotely.
+### The most valuable part of this project is working with a team and being able to learn the steps for development.
+### This assignment is a good starter for the group project, it helped us coordinate as a team and locate each member's strong points. 

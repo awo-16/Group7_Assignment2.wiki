@@ -8,7 +8,7 @@ Welcome to the Group7_Assignment2 Page 2 wiki!
 
 # **Elson**
 ![Screenshot 3](https://github.com/awo-16/Group7_Assignment2/blob/d0c6674429b73dcffb50545292a46b2247e21489/Group7_Assignment2/Elson_bio.png)
-### The most challenging part is trying to make my commit messages as tidy as possible corresponding to the work I've done.
+### The most challenging part is fixing the problems after merging all the branches into development branch.
 ### The most valuable part of the project is the teamwork and utilization of gitflow for the completion of the assignment.
 ### Nothing to change, the tasks are good practice for the objectives.
 

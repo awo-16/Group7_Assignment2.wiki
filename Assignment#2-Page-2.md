@@ -15,6 +15,6 @@ Welcome to the Group7_Assignment2 Page 2 wiki!
 # **Augusta**
  ![Screenshot 4](https://github.com/awo-16/Group7_Assignment2/assets/156536735/5a032056-ab08-485f-a4ce-5a8bb83a50b2>
 )
-### The most challenging part of the project was keeping track of the various steps and locations of items both locally and remotely.
+### The most challenging part of the project was coordinating the various items, locally and remotely, when working between GitHub, Git, and Eclipse. 
 ### The most valuable part of this project is working with a team and being able to learn the steps for development.
 ### This assignment is a good starter for the group project, it helped us coordinate as a team and locate each member's strong points. 

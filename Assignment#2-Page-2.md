@@ -17,4 +17,4 @@ Welcome to the Group7_Assignment2 Page 2 wiki!
 )
 ### The most challenging part of the project was coordinating the various items, locally and remotely, when working between GitHub, Git, and Eclipse. 
 ### The most valuable part of this project is working with a team and being able to learn the steps for development.
-### This assignment is a good starter for the group project, it helped us coordinate as a team and locate each member's strong points. 
+### This assignment is a good starter for the group project, it helped us collaborate as a team. 

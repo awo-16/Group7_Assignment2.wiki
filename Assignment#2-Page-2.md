@@ -13,7 +13,7 @@ Welcome to the Group7_Assignment2 Page 2 wiki!
 ### Nothing to change, the tasks are good practice for the objectives.
 
 # **Augusta**
- ![Screenshot 4](https://github.com/awo-16/Group7_Assignment2/assets/156536735/5a032056-ab08-485f-a4ce-5a8bb83a50b2>
+ ![Screenshot 4](https://github.com/awo-16/Group7_Assignment2/assets/156536735/5a032056-ab08-485f-a4ce-5a8bb83a50b2
 )
 ### The most challenging part of the project was coordinating the various items, locally and remotely, when working between GitHub, Git, and Eclipse. 
 ### The most valuable part of this project is working with a team and being able to learn the steps for development.
